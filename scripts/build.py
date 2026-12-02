@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://flubzies.dev"
 PARTIALS_DIR = ROOT / "partials"
-TARGET_GLOBS = ["*.html", "projects/*.html"]
+TARGET_GLOBS = ["*.html", "projects/*.html", "press/*.html"]
 
 # Maps a partial file to the regex span it replaces in every target page.
 PARTIALS = {
@@ -83,7 +83,7 @@ def write_canonicals():
 
 def write_sitemap():
     top_level = sorted(ROOT.glob("*.html"), key=lambda p: p.name != "index.html")
-    pages = top_level + sorted(ROOT.glob("projects/*.html"))
+    pages = top_level + sorted(ROOT.glob("projects/*.html")) + sorted(ROOT.glob("press/*.html"))
     entries = "\n".join(f"  <url><loc>{page_url(p)}</loc></url>" for p in pages)
     sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
