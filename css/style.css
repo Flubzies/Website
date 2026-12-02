@@ -1121,6 +1121,12 @@ body.cinematic-mode .project-body > p:not(.project-role) {
   padding: 8px 16px;
 }
 
+.contact-email {
+  color: var(--text);
+  font-weight: 600;
+  user-select: all;
+}
+
 .form-note {
   color: var(--text-muted);
   font-size: 0.85rem;
