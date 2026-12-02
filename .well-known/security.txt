@@ -1,4 +1,4 @@
-Contact: mailto:rileyclarke1996@gmail.com
+Contact: mailto:contact@flubzies.dev
 Contact: https://flubzies.dev/contact
 Expires: 2027-09-22T00:00:00.000Z
 Preferred-Languages: en
